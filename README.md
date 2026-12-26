@@ -4,5 +4,4 @@ Sou um programador iniciante, aprendendo fundamentos e grandes passos na program
 
 Junior em python 
 
-<img width="50" height="50" alt="python" src="https://github.com/user-attachments/assets/faeab86c-c73b-4107-9572-d28ad079587c" />
-
+<img width="100" height="100" alt="python-logo-symbol-transparente-png-735811696257415dbkifcuokn" src="https://github.com/user-attachments/assets/e6427cc2-1383-49f6-a7ba-61eb63a4ce3f" />
