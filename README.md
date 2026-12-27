@@ -8,6 +8,9 @@
 
 
 ### Tecnologias
+
+---
+
 <p align="center">
    <img src="https://skillicons.dev/icons?i=html,css,python,js,git,github&perline=10"alt="Linguagens"/>
 </p>
@@ -19,21 +22,16 @@
 * Full Stack
 * Hardware 
 
-### Desenvolvimento
+### Desenvolvimento 
 |Linguagens|Nível|
-|---|---|
+|:---|:---|        
 |Python 🐍️|🟢️ Junior |
 |.JS|🟡️ Familiarizado|
 |Java ☕️|📚️ Estudando | 
 |C#|🟣️ Próxima |
 
 ### Sistemas Estudados
-- Json { }
-  - armazenamento
-  - leitura e escrita
-- Qt6 ⚙️
-  - criação de UIs
-  - Apps desktop
-- SQL 🛢️
-  - Banco de dados
-  - Sistemas utilitários  
+|Json { }|PyQt6 ⚙️|SQL 🛢️|
+|---|---|---|
+|arquivos |criação UI |Banco de dados |
+|leitura e<br>escrita|APPs desktop|Sistemas e<br>Análise|
