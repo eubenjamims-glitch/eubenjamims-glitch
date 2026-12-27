@@ -20,18 +20,18 @@
 ### Habilidades 🎯️
 * Aprendizado rápido
 * Full Stack
-* Hardware 
+* Hardware
 
 ### Desenvolvimento 
-|Linguagens|Nível|
-|:---|:---|        
-|Python 🐍️|🟢️ Junior |
-|.JS|🟡️ Familiarizado|
-|Java ☕️|📚️ Estudando | 
-|C#|🟣️ Próxima |
-
+   |Linguagens|Nível|
+   |:---|:---|        
+   |Python 🐍️|🟢️ Junior |
+   |.JS|🟡️ Familiarizado|
+   |Java ☕️|📚️ Estudando | 
+   |C#|🟣️ Próxima |
+   
 ### Sistemas Estudados
-|Json { }|PyQt6 ⚙️|SQL 🛢️|
-|---|---|---|
-|arquivos |criação UI |Banco de dados |
-|leitura e<br>escrita|APPs desktop|Sistemas e<br>Análise|
+   |Json { }|PyQt6 ⚙️|SQL 🛢️|
+   |---|---|---|
+   |arquivos |criação UI |Banco de dados |
+   |leitura e<br>escrita|APPs desktop|Sistemas e<br>Análise|
