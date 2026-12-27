@@ -1,14 +1,26 @@
-# Olá, eu sou o benjamim 
+# Olá👋️, eu sou o Benjamim 
 
 Sou um programador iniciante, aprendendo fundamentos e grandes passos na programação
+<br>
+
+## Habilidades 🎯️
+* Aprendizado rápido
+* Full Stack
+* Hardware 
+
+### Linguagens
+- Junior em Python 🐍️
+  -   APIs 🌐
+  -   Json { }
+  -   SQL 💾
+  -   Qt6 ⚙️
+- Aprendendo Java ☕️
+
+- Aprendendo C#
+
+
+---
 
 <p align="center">
-  Junior em python 
-  
-  <img width="100" height="100" alt="python" src="https://github.com/user-attachments/assets/848d2931-2d80-47f3-8774-146c74451a74" 
-    style="display: inline-block;"/>
-  
-  Em andamento java
-  
-  <img width="100" height="100" alt="java-svgrepo-com" src="https://github.com/user-attachments/assets/f6531af4-1a8e-4f6c-8664-ead67e2daa1a" 
-    style="display: inline-block"/>
+   <img src="https://skillicons.dev/icons?i=html,css,python,java,cs,js,git,github&perline=10"alt="Linguagens"/>
+</p>
